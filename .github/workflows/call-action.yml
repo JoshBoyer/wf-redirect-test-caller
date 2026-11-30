@@ -1,0 +1,8 @@
+name: call-action
+on:
+  workflow_dispatch:
+jobs:
+  act_tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: JoshBoyer/wf-redirect-test-callee@v1
