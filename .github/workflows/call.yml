@@ -1,0 +1,14 @@
+name: call
+on:
+  workflow_dispatch:
+jobs:
+  wf_tag:
+    uses: JoshBoyer/wf-redirect-test-callee/.github/workflows/shared.yml@v1
+  wf_main:
+    uses: JoshBoyer/wf-redirect-test-callee/.github/workflows/shared.yml@main
+  wf_sha:
+    uses: JoshBoyer/wf-redirect-test-callee/.github/workflows/shared.yml@cfba799d54cd1dbde279763f75192dafd620175c
+  act_tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: JoshBoyer/wf-redirect-test-callee@v1
